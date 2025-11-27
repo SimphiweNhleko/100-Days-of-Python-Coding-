@@ -1,0 +1,7 @@
+print("Welcome To the Battle Band Name generator!")
+city= input("What city did you grow up?")
+print(city)
+pet= input("What was the name of yor pet?")
+print(pet)
+print("Awsome!Here is the name of your band, now let's Rock!!!")
+print(city+" "+ pet)
